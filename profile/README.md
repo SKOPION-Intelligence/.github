@@ -62,6 +62,13 @@
 | #83 *(Ext #7)* | `deepseek-prover-v2-671b` | 671B MoE Formal Theorem Prover | `87.89%` | `[87.51, 88.27]` | `86.44%` | `68.00 J` |
 | #86 *(Ext #10)* | `selene-1-mini-llama-3.1-8b` | Atla 8B Dedicated Judge | `87.05%` | `[86.65, 87.45]` | `97.24%` | `10.80 J` |
 
+## ZKBOM — Open Verification Standard & Commercial Compliance Passports (`v7.4.0` Spec · Release `v7.4.1`)
+
+- **Portal & Offline Verifier:** [https://zkbom.com](https://zkbom.com) · **Open Spec (`Apache-2.0`):** [`SKOPION-Intelligence/zkbom-spec`](https://github.com/SKOPION-Intelligence/zkbom-spec) (Release `v7.4.1` publishes the sole public zero-GPL PQ-only offline verifier `zkbom-airgapped-verifier-v7.4-pq.html`, `854,921 B`, `connect-src 'none'`; legacy hybrid `v7.4.html` `GPL-3.0` retired from public web distribution).
+- **Commercial Overview (EN / DE / PL):** [https://skopion.de/en/research-innovation/zkbom](https://skopion.de/en/research-innovation/zkbom) · Sole Owner & Operator: **SKOPION Intelligence** (`Einzelunternehmen`, Mönchengladbach, DE · `EU PIC 861665939` · `EU TR 6754991107431-09` · `VAT DE297106209` · distinct from the `BSFZ-Siegel 2026 (§ 2 FZulG) for in-house R&D` / `SKOPION Verdict` research program).
+- **Strict Licensing Boundary:** `Apache-2.0` covers the published protocol spec, schemas, and test vectors; the proof generator (`zkpass` CLI/CI runner), Kubernetes/Helm/Terraform/MCP operators, Tier-2 Confidential TEE Anchor, and Tier-3 Zero-Source binary forensics are proprietary commercially licensed software/services of SKOPION Intelligence (not `Apache-2.0`; mutual NDA before non-public technical disclosure).
+- **Statutory Boundary:** Deterministic offline verification proves artifact conformance at timestamp *T* against pinned `zk-sbom-trust-pins/v1` roots and does not replace a statutory EU CRA Notified Body conformity assessment under Regulation `(EU) 2024/2847` Art. 32(2).
+
 ---
 
 <a id="deutsch-dach--kritis-übersicht"></a>
@@ -72,6 +79,8 @@
 - **Offizielles Dossier & Ergebnis-Explorer (DE):** [https://skopion.de/de/forschung-innovation/skopion-verdict-ki-forschungsprogramm](https://skopion.de/de/forschung-innovation/skopion-verdict-ki-forschungsprogramm)
 - **Veröffentlichung `v33.5.0` (DOI `10.5281/zenodo.24591232`):** **`87,64 %`** Decision Index 0.4.1 (`13.180` Anfragen, `Pure-2Pillar-BFT`), **#1** Legacy 44 (`90,691 %`), **#1** Non-Saturated 26 (`86,368 %`), **#1** Security 30-Suite (`88,540 %`), **`0,00 %`** Code-PI ASR, **`100,0 %`** LangAware-CompCRC-Übereinstimmung und **`90,57 %`** CRISP-Arbeitslastreduktion über `8` blinde Multi-Lang-OSS-Repositories (`Python/Go/Rust/TypeScript`), `Semgrep 0` Befunde (`200` Regeln), `46/46` E2E-Tests, `230/230` unveränderliche Forschungs-Vaults.
 - **Archivierte Basis `v24.0 OMNI-SENTINEL` (DOI `10.5281/zenodo.24295340`):** Platz #1 Global (`99,92 %` Strict-238 über `240` Suiten / `140` Modelle). Trainingsgewichte verbleiben zu 100 % proprietär.
+- **ZKBOM Compliance Passports (`v7.4.0`-Spec · Release `v7.4.1`, getrennt von BSFZ-/Verdict-FuE):** Offener Prüfstandard (`Apache-2.0`: [`SKOPION-Intelligence/zkbom-spec`](https://github.com/SKOPION-Intelligence/zkbom-spec) · [https://zkbom.com](https://zkbom.com)) mit alleinigem öffentlichen PQ-Only-Zero-GPL-Verifier (`zkbom-airgapped-verifier-v7.4-pq.html`, `854.921 B`, `connect-src 'none'`); kommerziell lizenzierter Proof-Generator (`zkpass`), CI/CD-Integrationsbetrieb, Tier-2 TEE und Tier-3 Binary Forensics durch SKOPION Intelligence ([Übersicht](https://skopion.de/de/forschung-innovation/zkbom)).
+- **Rechtliche Abgrenzung (EU CRA Art. 32(2)):** Deterministische Offline-Prüfung bestätigt Policy-Konformität zum Zeitpunkt *T* gegen gepinnte `zk-sbom-trust-pins/v1`-Roots und ersetzt keine gesetzliche Konformitätsbewertung durch eine Benannte Stelle nach Verordnung `(EU) 2024/2847`.
 
 </details>
 
@@ -85,5 +94,7 @@
 - **Oficjalna dokumentacja i eksplorator wyników (PL):** [https://skopion.de/pl/badania-innowacje/program-badawczy-ai-skopion-verdict](https://skopion.de/pl/badania-innowacje/program-badawczy-ai-skopion-verdict)
 - **Wydanie `v33.5.0` (DOI `10.5281/zenodo.24591232`):** **`87,64%`** Decision Index 0.4.1 (`13 180` zapytań, `Pure-2Pillar-BFT`), **#1** Legacy 44 (`90,691%`), **#1** Non-Saturated 26 (`86,368%`), **#1** Security 30-Suite (`88,540%`), **`0,00%`** Code-PI ASR, **`100,0%`** zgodności LangAware CompCRC oraz **`90,57%`** redukcji nakładu pracy CRISP w ślepym benchmarku `8` publicznych repozytoriów OSS (`Python/Go/Rust/TypeScript`), `Semgrep 0` alertów (`200` reguł), `46/46` testów E2E, `230/230` kryptograficznie weryfikowanych sejfów badawczych.
 - **Zarchiwizowana baza `v24.0 OMNI-SENTINEL` (DOI `10.5281/zenodo.24295340`):** #1 na świecie (`99,92%` Strict-238 w ramach `240` benchmarków / `140` modeli). Wagi modeli pozostają w 100% własnościowe.
+- **ZKBOM Compliance Passports (Specyfikacja `v7.4.0` · Wydanie `v7.4.1`, oddzielone od B+R BSFZ / Verdict):** Otwarty standard weryfikacji (`Apache-2.0`: [`SKOPION-Intelligence/zkbom-spec`](https://github.com/SKOPION-Intelligence/zkbom-spec) · [https://zkbom.com](https://zkbom.com)) z jedynym publicznym weryfikatorem offline PQ-Only Zero-GPL (`zkbom-airgapped-verifier-v7.4-pq.html`, `854 921 B`, `connect-src 'none'`); komercyjnie licencjonowany generator dowodów (`zkpass`), operatory CI/CD, Tier-2 TEE i forensyka binarna Tier-3 w SKOPION Intelligence ([omówienie](https://skopion.de/pl/badania-innowacje/zkbom)).
+- **Granica prawna (EU CRA Art. 32(2)):** Deterministyczna weryfikacja offline potwierdza zgodność z polityką w chwili *T* względem przypiętych korzeni `zk-sbom-trust-pins/v1` i nie zastępuje ustawowej oceny zgodności przez jednostkę notyfikowaną na mocy Rozporządzenia `(UE) 2024/2847`.
 
 </details>
