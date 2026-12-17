@@ -66,7 +66,7 @@
 ## ZKBOM
 
 - **Portal & Commercial Overview:** [https://zkbom.com](https://zkbom.com) ([SKOPION Intelligence overview](https://skopion.de/en/research-innovation/zkbom))
-- **Scope:** ZKBOM provides commercial software and cryptography compliance verification for regulated supply chains without disclosing proprietary source code. Non-public technical documentation is shared only under a mutual NDA and separate commercial terms, and verification outputs do not replace a statutory EU CRA conformity assessment by a Notified Body under Regulation (EU) 2024/2847.
+- **Scope:** ZKBOM provides commercial software compliance verification for regulated supply chains without disclosing source code or internal component lists. Non-public technical documentation is shared only under a mutual NDA and separate commercial terms, and verification outputs do not replace a statutory EU CRA conformity assessment by a Notified Body under Regulation (EU) 2024/2847.
 - **Official Channels:** [LinkedIn](https://www.linkedin.com/company/zkbom/) · [Bluesky (@zkbom.com)](https://bsky.app/profile/zkbom.com) · [Fediverse (@zkbom@zkbom.com)](https://social.zkbom.com/@zkbom)
 
 ## VersionSec — Standalone Open-Source Forge Posture CLI (`Apache-2.0`)
